@@ -2,7 +2,7 @@
 
 [![](https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,50:1a0533,100:0d0d0d&height=200&text=Piyush%20Pattanayak&fontSize=52&fontColor=7C3AED&fontAlignY=50&animation=fadeIn&desc=CS%20Engineer%20%C2%B7%20Problem%20Solver%20%C2%B7%20Builder&descSize=17&descAlignY=72&descColor=b39ddb)](https://github.com/Piyushpattanayakkk)
 
-[![](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=7C3AED&center=true&vCenter=true&width=750&lines=I+don't+just+write+code.+I+solve+problems+with+it.;2nd+Year+%7C+KL+University+%7C+CSE+%7C+CGPA+9.38;CodeChef+3+Star+%E2%98%85%E2%98%85%E2%98%85+%7C+LeetCode+Grinder+%7C+SIH+National;Every+bug+is+a+lesson.+Every+build+is+a+step+forward.)](https://github.com/Piyushpattanayakkk)
+[![](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=7C3AED&center=true&vCenter=true&width=750&lines=I+don't+just+write+code.+I+solve+problems+with+it.;3rd+Year+%7C+KL+University+%7C+CSE+%7C+CGPA+9.46;CodeChef+3+Star+%E2%98%85%E2%98%85%E2%98%85+%7C+LeetCode+Grinder+%7C+SIH+National;Every+bug+is+a+lesson.+Every+build+is+a+step+forward.)](https://github.com/Piyushpattanayakkk)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a0533?style=for-the-badge&logo=linkedin&logoColor=7C3AED)](https://www.linkedin.com/in/piyush-pattanayak/)
 [![Gmail](https://img.shields.io/badge/Gmail-1a0533?style=for-the-badge&logo=gmail&logoColor=7C3AED)](mailto:pattnayakpiyush0@gmail.com)
