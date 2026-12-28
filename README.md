@@ -18,7 +18,7 @@
 
 > *"I don't find bugs annoying. I find them interesting — because every bug has a reason, and finding that reason makes me better."*
 
-I'm a 3rd-year B.Tech CSE student at KL University (CGPA: 9.46/10). I got into programming because I kept running into problems that felt solvable — and I haven't stopped solving them since. I build things that actually work, not just things that look like they work.
+I am a 3rd-year B.Tech CSE student at KL University (CGPA: 9.46/10). I got into programming because I kept running into problems that felt solvable — and I haven't stopped solving them since. I build things that actually work, not just things that look like they work.
 
 🛠️ Currently building **ResuPath** — an AI-powered resume parser that extracts skills, experiences & gaps and maps them to real career paths using NLP and structured data pipelines
 
